@@ -1,0 +1,42 @@
+# Vivado temporary files and directories
+*.log
+*.jou
+*.pb
+*.vxml
+*.str
+.Xil/
+xsim.dir/
+xsim.ini
+webtalk*.log
+webtalk*.jou
+webtalk_key.export
+usage_statistics_webtalk.xml
+webtalk.wdm
+xil_*.str
+vivado.pid
+vivado_*.str
+vivado_pid*.str
+.cache/
+.hw/
+.ip_user_files/
+*.runs/
+*.srcs/
+*.sim/
+*.ip_user_files/
+*.hw/
+*.cache/
+*.iops/
+
+# ModelSim / QuestaSim temporary files
+work/
+transcript
+vsim.wlf
+*.wlf
+covhtmlreport/
+*.cov
+*.ucdb
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
